@@ -1,0 +1,7 @@
+# Remote-only Supabase project (no local Docker stack).
+# Migrations are applied with: npm run db:migrate
+
+project_id = "gkzjmtcjeqfrhxsctwkd"
+
+[db]
+major_version = 15
